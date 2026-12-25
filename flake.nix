@@ -24,8 +24,6 @@
             rust-analyzer
             clippy
             rustfmt
-            mold
-            clang
             # Runtime libs
             stdenv.cc.cc
           ];
